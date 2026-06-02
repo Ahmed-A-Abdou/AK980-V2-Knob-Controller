@@ -1,3 +1,19 @@
+# 🎛️ Universal Knob Re-mapper
+
+Why should your keyboard knob only control volume? 🤔
+
+**Universal Knob Re-mapper** lets you turn your keyboard's knob into whatever you want using Python. Rotate it, press it, and map it to custom actions, shortcuts, macros, scripts, or system controls.
+
+✨ Control media  
+🌞 Adjust brightness  
+🖥️ Switch desktops  
+🚀 Launch apps  
+⚡ Automate workflows
+
+Simple, flexible, and fun to customize.
+
+> No vendor software. No firmware flashing. Just Python and endless possibilities.
+
 # Installation
 
 ## 1. Install Python
@@ -28,11 +44,12 @@ This will install all required packages:
 
 ## 3. Launch the Application
 
-Navigate to the project folder:
+Download the Project:
 
-```bash
-cd "path\to\project"
-```
+1. Click the **Code** button on the GitHub repository page.
+2. Select **Download ZIP**.
+3. Extract the ZIP file to your preferred location.
+4. Open a terminal in the extracted project folder.
 
 Start the application:
 
